@@ -1,0 +1,5 @@
+[global]
+skipOnboarding = true
+
+[browser]
+gatherUsageStats = false
